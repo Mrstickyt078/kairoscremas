@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAIRÓS — Cremas Premium con Sebo de Res Natural</title>
+    <meta name="description" content="KAIRÓS · Cremas premium 100% naturales con sebo de res. Nutrición profunda, regeneración y cuidado de la piel.">
+    <meta name="theme-color" content="#3D2E1F">
+    <meta name="author" content="KAIRÓS">
+    <meta name="robots" content="index,follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KAIRÓS — Cremas Premium con Sebo de Res Natural">
+    <meta property="og:description" content="Cremas premium 100% naturales con sebo de res. Belleza atemporal, nutrida por la naturaleza.">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="KAIRÓS">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="KAIRÓS — Cremas Premium con Sebo de Res Natural">
+    <meta name="twitter:description" content="Cremas premium 100% naturales con sebo de res.">
+
+    <!-- Favicon inline (sin requests externos) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237B5E3B'/><stop offset='1' stop-color='%233D2E1F'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><text x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23D4AF37'>K</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237B5E3B'/><stop offset='1' stop-color='%233D2E1F'/></linearGradient></defs><rect width='180' height='180' rx='40' fill='url(%23g)'/><text x='90' y='124' text-anchor='middle' font-family='Georgia,serif' font-size='100' font-weight='700' fill='%23D4AF37'>K</text></svg>">
+
+    <!-- PWA manifest inline -->
+    <link rel="manifest" href='data:application/manifest+json,{"name":"KAIRÓS — Cremas Premium","short_name":"KAIRÓS","start_url":".","display":"standalone","background_color":"%23FAF7F2","theme_color":"%233D2E1F","icons":[{"src":"data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 512 512%27><defs><linearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27><stop offset=%270%27 stop-color=%27%237B5E3B%27/><stop offset=%271%27 stop-color=%27%233D2E1F%27/></linearGradient></defs><rect width=%27512%27 height=%27512%27 rx=%27110%27 fill=%27url(%23g)%27/><text x=%27256%27 y=%27352%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%27280%27 font-weight=%27700%27 fill=%27%23D4AF37%27>K</text></svg>","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}]}'>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory:   '#FAF7F2',
+                        cream:   '#F3ECE1',
+                        sand:    '#E7DBC9',
+                        walnut:  { 50: '#F6F1EA', 100: '#E8DCC8', 200: '#C9AE89', 300: '#A98A5E', 400: '#7B5E3B', 500: '#5C4530', 600: '#3D2E1F', 700: '#2C2014' },
+                        gold:    { 400: '#E1C36E', 500: '#D4AF37', 600: '#B8932A' },
+                        ink:     '#1F1B17'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans:  ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+                    },
+                    boxShadow: {
+                        soft:  '0 10px 30px -12px rgba(61, 46, 31, 0.18)',
+                        lift:  '0 22px 50px -20px rgba(61, 46, 31, 0.35)',
+                        gold:  '0 10px 30px -10px rgba(212, 175, 55, 0.45)'
+                    },
+                    keyframes: {
+                        floaty:  { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } },
+                        shine:   { '0%':   { transform: 'translateX(-120%) skewX(-12deg)' }, '100%': { transform: 'translateX(220%) skewX(-12deg)' } },
+                        fadeUp:  { '0%':   { opacity: 0, transform: 'translateY(16px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } }
+                    },
+                    animation: {
+                        floaty:  'floaty 4s ease-in-out infinite',
+                        shine:   'shine 2.4s ease-in-out infinite',
+                        'fade-up': 'fadeUp .6s ease-out both'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        html, body { font-family: 'Inter', system-ui, sans-serif; color: #1F1B17; background: #FAF7F2; }
+        h1,h2,h3,.font-display { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.01em; }
+        section[id] { scroll-margin-top: 5rem; }
+        .line-clamp-2 { display: -webkit-box; line-clamp: 2; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+        /* Mesh gradient animado del hero */
+        .mesh-bg {
+            background:
+                radial-gradient(55% 55% at 18% 22%, rgba(212,175,55,0.55) 0%, transparent 60%),
+                radial-gradient(45% 45% at 85% 18%, rgba(225,195,110,0.35) 0%, transparent 65%),
+                radial-gradient(50% 50% at 75% 85%, rgba(255,255,255,0.20) 0%, transparent 60%),
+                radial-gradient(60% 60% at 25% 90%, rgba(124,94,59,0.55) 0%, transparent 60%),
+                linear-gradient(135deg, #2C2014 0%, #3D2E1F 45%, #5C4530 100%);
+            background-size: 200% 200%, 200% 200%, 200% 200%, 200% 200%, 100% 100%;
+            animation: meshMove 18s ease-in-out infinite;
+        }
+        @keyframes meshMove {
+            0%, 100% { background-position: 0% 0%, 100% 0%, 100% 100%, 0% 100%, 0 0; }
+            50%      { background-position: 30% 20%, 70% 30%, 60% 80%, 20% 70%, 0 0; }
+        }
+
+        /* Word reveal del titular */
+        .word { display: inline-block; opacity: 0; transform: translateY(28px); animation: wordIn .9s cubic-bezier(.2,.7,.2,1) forwards; }
+        @keyframes wordIn { to { opacity: 1; transform: translateY(0); } }
+
+        /* Marquee de confianza */
+        .marquee { display: flex; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+        .marquee__track { display: flex; gap: 3rem; padding-right: 3rem; animation: scrollX 38s linear infinite; flex-shrink: 0; min-width: 100%; }
+        .marquee:hover .marquee__track { animation-play-state: paused; }
+        @keyframes scrollX { to { transform: translateX(-100%); } }
+
+        /* Tilt 3D producto */
+        .tilt { transform-style: preserve-3d; transition: transform .25s ease; will-change: transform; }
+        .tilt > * { transform: translateZ(0); }
+
+        /* Barra de progreso de scroll */
+        #scrollProgress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #D4AF37, #E1C36E, #D4AF37); z-index: 60; transition: width .1s linear; box-shadow: 0 0 12px rgba(212,175,55,.45); }
+
+        /* Social proof toast */
+        #socialProof { position: fixed; bottom: 24px; left: 24px; z-index: 55; max-width: 340px; transform: translateY(140%); opacity: 0; transition: transform .5s cubic-bezier(.2,.8,.2,1), opacity .4s; pointer-events: none; }
+        #socialProof.show { transform: translateY(0); opacity: 1; pointer-events: auto; }
+        @media (max-width: 640px) { #socialProof { left: 12px; right: 12px; bottom: 90px; max-width: none; } }
+
+        /* Magnetic button — el JS aplica translate; aquí solo transición */
+        .magnetic { transition: transform .25s cubic-bezier(.2,.8,.2,1); }
+
+        /* Countdown */
+        .cd-cell { display: inline-flex; flex-direction: column; align-items: center; min-width: 48px; padding: 6px 8px; background: rgba(255,255,255,.08); border-radius: 8px; border: 1px solid rgba(212,175,55,.25); }
+        .cd-cell b { font-family: 'Playfair Display', Georgia, serif; font-size: 1.5rem; line-height: 1; color: #E1C36E; font-weight: 700; font-variant-numeric: tabular-nums; }
+        .cd-cell span { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(250,247,242,.6); margin-top: 4px; }
+
+        /* A11y: focus visible polished */
+        :focus { outline: none; }
+        :focus-visible { outline: 2px solid #D4AF37; outline-offset: 3px; border-radius: 4px; }
+
+        /* Skip link */
+        .skip-link { position: absolute; left: -9999px; top: 8px; background: #3D2E1F; color: #FAF7F2; padding: 10px 16px; border-radius: 8px; z-index: 100; font-weight: 600; }
+        .skip-link:focus { left: 12px; }
+
+        /* Cart drawer */
+        #cartBackdrop { position: fixed; inset: 0; background: rgba(31,27,23,.55); backdrop-filter: blur(4px); z-index: 65; opacity: 0; pointer-events: none; transition: opacity .3s; }
+        #cartBackdrop.open { opacity: 1; pointer-events: auto; }
+        #cartDrawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 100vw); background: #FAF7F2; z-index: 66; transform: translateX(100%); transition: transform .4s cubic-bezier(.2,.8,.2,1); display: flex; flex-direction: column; box-shadow: -22px 0 60px -20px rgba(31,27,23,.4); }
+        #cartDrawer.open { transform: translateX(0); }
+
+        /* Quick view modal */
+        #quickViewBackdrop { position: fixed; inset: 0; background: rgba(31,27,23,.55); backdrop-filter: blur(4px); z-index: 70; opacity: 0; pointer-events: none; transition: opacity .3s; }
+        #quickViewBackdrop.open { opacity: 1; pointer-events: auto; }
+        #quickViewModal { position: fixed; inset: 0; z-index: 71; display: flex; align-items: center; justify-content: center; padding: 1rem; opacity: 0; pointer-events: none; transition: opacity .3s; }
+        #quickViewModal.open { opacity: 1; pointer-events: auto; }
+        #quickViewModal > div { transform: scale(.96); transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+        #quickViewModal.open > div { transform: scale(1); }
+
+        /* FAQ accordion */
+        .faq-item summary { list-style: none; cursor: pointer; }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item .chev { transition: transform .3s; }
+        .faq-item[open] .chev { transform: rotate(180deg); }
+        .faq-item[open] summary .faq-q { color: #3D2E1F; }
+        .faq-body { max-height: 0; overflow: hidden; transition: max-height .35s ease, padding .25s ease; }
+        .faq-item[open] .faq-body { max-height: 600px; }
+
+        /* Cart badge bump */
+        @keyframes bump { 0%,100% { transform: scale(1); } 40% { transform: scale(1.35); } }
+        .bump { animation: bump .4s ease; }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+        }
+
+        .grain::before {
+            content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .08; mix-blend-mode: overlay;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.6'/></svg>");
+        }
+
+        /* Filter button (state hooks used by JS) */
+        .filter-btn { transition: all .25s ease; }
+        .filter-btn.active { background: #3D2E1F; color: #fff; border-color: #3D2E1F; box-shadow: 0 6px 16px -6px rgba(61,46,31,.5); }
+
+        .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+        .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+
+<body class="antialiased">
+
+<a href="#productos" class="skip-link">Saltar al contenido</a>
+
+<!-- Barra de progreso de scroll -->
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Sprite SVG (logos de marca oficiales + iconos UI) -->
+<svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0Zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881Z"/></symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12S0 5.417 0 12.044c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+        <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/></symbol>
+        <symbol id="i-star-outline" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/></symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></symbol>
+        <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 13.5 8.5 20 10l-6.5 1.5L12 18l-1.5-6.5L4 10l6.5-1.5z"/></symbol>
+        <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M19 5c-7 0-14 4-14 13 0 1 .5 2 1.5 2 9 0 13-7 13-13V5h-.5Z M6.5 19c3-6 7-9 12-10"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6l-8-3Z M9 12l2 2 4-4"/></symbol>
+        <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12Z"/></symbol>
+        <symbol id="i-flask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9V3"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21Z"/></symbol>
+        <symbol id="i-feather" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m4 20 7-7m-1 1h6a6 6 0 0 0 0-12c-6 0-12 4-12 12v6h6V14"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.34 1.9.65 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.22a2 2 0 0 1 2.11-.45c.91.31 1.85.53 2.81.65a2 2 0 0 1 1.72 2.03Z"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 22s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12Z M12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></symbol>
+        <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2.2l2.2 12.3a1.5 1.5 0 0 0 1.5 1.2h9.4a1.5 1.5 0 0 0 1.4-1l2.3-7H6 M9.5 21a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z M17.5 21a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m6 6 12 12 M18 6 6 18"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14 M5 12h14"/></symbol>
+        <symbol id="i-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 12h14"/></symbol>
+        <symbol id="i-chevron-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18 M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2 M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6 M10 11v6 M14 11v6"/></symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h16 M4 12h16 M4 18h16"/></symbol>
+    </defs>
+</svg>
+
+<!-- Top bar -->
+<div class="bg-walnut-700 text-ivory/90 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+        <p class="flex items-center gap-2"><span class="text-gold-500">✦</span> Envíos a toda Colombia · Pago contra entrega disponible</p>
+        <p class="hidden sm:flex items-center gap-3">
+            <a href="https://wa.me/573204276960" target="_blank" class="hover:text-gold-400 transition">WhatsApp +57 320 4276960</a>
+            <span class="opacity-30">|</span>
+            <a href="mailto:contacto@cremaspremium.com" class="hover:text-gold-400 transition">contacto@cremaspremium.com</a>
+        </p>
+    </div>
+</div>
+
+<!-- Navbar -->
+<nav class="sticky top-0 z-50 backdrop-blur-md bg-ivory/80 border-b border-walnut-100/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+            <a href="#inicio" class="flex items-center gap-2 group">
+                <span class="w-9 h-9 rounded-full bg-gradient-to-br from-walnut-500 to-walnut-700 grid place-items-center text-gold-500 font-serif font-bold shadow-soft">K</span>
+                <span class="font-serif text-xl tracking-wide text-walnut-700">KAIRÓS</span>
+            </a>
+
+            <ul class="hidden lg:flex items-center gap-7 text-sm font-medium text-walnut-600">
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('inicio')">Inicio</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('beneficios')">Beneficios</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('productos')">Productos</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('combos')">Combos</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('faq')">FAQ</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('testimonios')">Testimonios</a></li>
+                <li><a class="cursor-pointer hover:text-gold-600 transition" onclick="scrollToSection('contacto')">Contacto</a></li>
+            </ul>
+
+            <div class="flex items-center gap-2">
+                <!-- Cart button -->
+                <button onclick="openCart()" aria-label="Abrir carrito" class="relative p-2.5 rounded-full text-walnut-600 hover:bg-walnut-50 transition">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-cart"/></svg>
+                    <span id="cartBadge" class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 grid place-items-center bg-gold-500 text-walnut-700 text-[10px] font-bold rounded-full">0</span>
+                </button>
+
+                <a href="https://wa.me/573204276960" target="_blank" rel="noopener" class="hidden lg:inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-walnut-700 font-semibold text-sm px-4 py-2 rounded-full shadow-gold transition">
+                    <svg class="w-4 h-4" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Pide por WhatsApp
+                </a>
+
+                <button id="menuBtn" class="lg:hidden p-2 rounded-md text-walnut-600 hover:bg-walnut-50" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden pb-4">
+            <ul class="flex flex-col gap-1 text-walnut-600 text-base font-medium">
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('inicio')">Inicio</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('beneficios')">Beneficios</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('productos')">Productos</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('combos')">Combos</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('faq')">FAQ</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('testimonios')">Testimonios</a></li>
+                <li><a class="block px-3 py-2 rounded hover:bg-walnut-50" onclick="scrollToSection('contacto')">Contacto</a></li>
+                <li><a href="https://wa.me/573204276960" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 px-3 py-2 rounded bg-gold-500 text-walnut-700 font-semibold mt-2 text-center">
+                    <svg class="w-4 h-4" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Pide por WhatsApp
+                </a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="inicio" class="relative overflow-hidden grain mesh-bg">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-20 sm:py-28 lg:py-36 text-ivory">
+        <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-2 bg-ivory/10 border border-ivory/20 rounded-full px-4 py-1.5 text-xs sm:text-sm text-gold-400 backdrop-blur-sm animate-fade-up">
+                <svg class="w-3.5 h-3.5" aria-hidden="true"><use href="#i-sparkle"/></svg>
+                Cuidado natural de la piel · Hecho a mano
+            </span>
+            <h1 id="heroTitle" class="mt-6 font-serif text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.05]">
+                <span data-words="Belleza atemporal,"></span><br>
+                <span class="text-gold-400" data-words="nutrida por la naturaleza."></span>
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl text-ivory/85 max-w-2xl animate-fade-up" style="animation-delay:.7s">
+                Cremas premium 100% naturales formuladas con <strong class="text-gold-400">sebo de res puro</strong>. Hidratación profunda, regeneración celular y una piel visiblemente más radiante.
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4 animate-fade-up" style="animation-delay:.85s">
+                <button onclick="scrollToSection('productos')" data-magnetic
+                        class="magnetic inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-walnut-700 font-semibold px-7 py-3.5 rounded-full shadow-gold">
+                    Ver productos
+                    <svg class="w-4 h-4" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                </button>
+                <button onclick="scrollToSection('combos')"
+                        class="inline-flex items-center gap-2 bg-transparent border border-ivory/40 hover:bg-ivory/10 text-ivory font-semibold px-7 py-3.5 rounded-full transition">
+                    <svg class="w-4 h-4" aria-hidden="true"><use href="#i-sparkle"/></svg>
+                    Ver combos
+                </button>
+            </div>
+
+            <!-- Trust strip con contadores animados -->
+            <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-6 text-ivory/85 animate-fade-up" style="animation-delay:1s">
+                <div>
+                    <p class="font-serif text-3xl text-gold-400"><span class="counter" data-target="5000" data-prefix="+" data-thousands="true">+0</span></p>
+                    <p class="text-sm">clientes felices</p>
+                </div>
+                <div>
+                    <p class="font-serif text-3xl text-gold-400"><span class="counter" data-target="100" data-suffix="%">0%</span></p>
+                    <p class="text-sm">natural · sin parabenos</p>
+                </div>
+                <div>
+                    <p class="font-serif text-3xl text-gold-400 inline-flex items-center gap-1.5">
+                        <svg class="w-6 h-6" aria-hidden="true"><use href="#i-star"/></svg>
+                        <span class="counter" data-target="4.9" data-decimals="1">0.0</span>
+                    </p>
+                    <p class="text-sm">calificación promedio</p>
+                </div>
+                <div>
+                    <p class="font-serif text-3xl text-gold-400"><span class="counter" data-target="24" data-suffix="h">0h</span></p>
+                    <p class="text-sm">hidratación efectiva</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wave divider -->
+    <div class="relative leading-[0]" aria-hidden="true">
+        <svg class="block w-full h-12 sm:h-16" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path fill="#FAF7F2" d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z"/>
+        </svg>
+    </div>
+</section>
+
+<!-- Marquee de confianza -->
+<section aria-label="Garantías" class="bg-ivory border-y border-sand/60 py-4">
+    <div class="marquee text-walnut-600 text-sm font-semibold uppercase tracking-[0.2em]">
+        <div class="marquee__track" id="marqueeTrack">
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-shield"/></svg> Pago contra entrega</span>
+            <span class="text-gold-500">✦</span>
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-leaf"/></svg> 100% Natural · Sin parabenos</span>
+            <span class="text-gold-500">✦</span>
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-pin"/></svg> Envío a toda Colombia</span>
+            <span class="text-gold-500">✦</span>
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-star"/></svg> +5.000 clientes satisfechos</span>
+            <span class="text-gold-500">✦</span>
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-heart"/></svg> Hecho a mano en Colombia</span>
+            <span class="text-gold-500">✦</span>
+            <span class="flex items-center gap-3"><svg class="w-4 h-4 text-gold-500" aria-hidden="true"><use href="#i-sparkle"/></svg> Resultados visibles en 2 semanas</span>
+            <span class="text-gold-500">✦</span>
+        </div>
+    </div>
+</section>
+
+<!-- Promociones -->
+<section id="promocion" class="relative py-10 sm:py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div id="promotionBanner" class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-walnut-700 to-walnut-500 text-ivory shadow-lift">
+            <div class="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-gold-500/20 blur-2xl"></div>
+            <div class="absolute -bottom-12 -left-12 w-48 h-48 rounded-full bg-gold-500/10 blur-3xl"></div>
+
+            <div class="relative grid md:grid-cols-5 gap-8 p-6 sm:p-10 items-center">
+                <div class="md:col-span-3">
+                    <p class="text-gold-400 font-medium tracking-[0.3em] text-xs uppercase flex items-center gap-2">
+                        <span class="inline-block w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                        Oferta limitada
+                    </p>
+                    <h3 class="font-serif text-2xl sm:text-3xl mt-2 leading-tight">Descuento exclusivo en tu primer pedido</h3>
+                    <p class="mt-2 text-ivory/85 text-sm sm:text-base">Usa este código al contactarnos por WhatsApp y obtén <strong id="discountPercentDisplay" class="text-gold-400">20</strong>% OFF.</p>
+
+                    <!-- Countdown -->
+                    <div class="mt-5">
+                        <p class="text-xs uppercase tracking-[0.2em] text-ivory/60 mb-2">Termina en</p>
+                        <div id="countdown" class="flex gap-2">
+                            <div class="cd-cell"><b id="cdH">00</b><span>Horas</span></div>
+                            <div class="cd-cell"><b id="cdM">00</b><span>Min</span></div>
+                            <div class="cd-cell"><b id="cdS">00</b><span>Seg</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 text-center md:text-right">
+                    <p class="text-xs uppercase tracking-widest text-ivory/70 mb-2">Tu código</p>
+                    <div class="inline-block border-2 border-dashed border-gold-400 rounded-xl px-5 py-3 font-mono text-xl tracking-[0.2em] bg-ivory/5">
+                        <span id="discountCodeDisplay">KAIROS2024</span>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wa.me/573204276960" target="_blank" rel="noopener"
+                           class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-walnut-700 font-semibold text-sm px-5 py-2.5 rounded-full transition">
+                            <svg class="w-4 h-4" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                            Reclamar ahora
+                            <svg class="w-4 h-4" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Beneficios -->
+<section id="beneficios" class="py-24 sm:py-28 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto reveal">
+            <p class="text-gold-600 uppercase tracking-[0.25em] text-xs font-semibold">Beneficios</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-walnut-700 mt-3">Por qué elegir KAIRÓS</h2>
+            <p class="mt-4 text-walnut-500">Cada fórmula está pensada para nutrir, proteger y revelar lo mejor de tu piel — sin químicos agresivos, sin atajos.</p>
+        </div>
+
+        <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:text-walnut-700 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-leaf"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">100% Natural</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">Ingredientes de la más alta calidad, sin químicos ni parabenos. Pureza que tu piel agradece.</p>
+            </div>
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-sparkle"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">Nutrición profunda</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">El sebo de res penetra capas profundas, hidratando y regenerando desde adentro.</p>
+            </div>
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-shield"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">Protección natural</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">Una barrera invisible que defiende tu piel frente a la contaminación y el estrés ambiental.</p>
+            </div>
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-feather"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">Textura sedosa</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">Absorción rápida y acabado aterciopelado. Sin grasa, sin pesadez.</p>
+            </div>
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-flask"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">Respaldo dermatológico</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">Fórmulas desarrolladas con investigación dermatológica y pruebas de eficacia.</p>
+            </div>
+            <div class="reveal group bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift hover:-translate-y-1 transition">
+                <div class="w-14 h-14 rounded-xl bg-walnut-50 text-walnut-700 grid place-items-center group-hover:bg-gold-500 group-hover:scale-110 transition">
+                    <svg class="w-7 h-7" aria-hidden="true"><use href="#i-heart"/></svg>
+                </div>
+                <h3 class="font-serif text-xl text-walnut-700 mt-5">Sostenible</h3>
+                <p class="mt-2 text-walnut-500 text-sm leading-relaxed">Ingredientes responsables y empaque ecológico. Belleza que no daña al planeta.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Productos -->
+<section id="productos" class="py-24 sm:py-28 bg-gradient-to-b from-cream to-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto reveal">
+            <p class="text-gold-600 uppercase tracking-[0.25em] text-xs font-semibold">Catálogo</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-walnut-700 mt-3">Nuestros productos</h2>
+            <p class="mt-4 text-walnut-500">Una colección curada para cada necesidad de tu piel.</p>
+        </div>
+
+        <div class="mt-10 flex flex-wrap justify-center gap-3">
+            <button class="filter-btn active px-5 py-2 rounded-full text-sm font-semibold border-2 border-walnut-300 text-walnut-600 bg-white" onclick="filterProducts('todos', event)">Todos</button>
+            <button class="filter-btn px-5 py-2 rounded-full text-sm font-semibold border-2 border-walnut-300 text-walnut-600 bg-white" onclick="filterProducts('facial', event)">Faciales</button>
+            <button class="filter-btn px-5 py-2 rounded-full text-sm font-semibold border-2 border-walnut-300 text-walnut-600 bg-white" onclick="filterProducts('corporal', event)">Corporales</button>
+            <button class="filter-btn px-5 py-2 rounded-full text-sm font-semibold border-2 border-walnut-300 text-walnut-600 bg-white" onclick="filterProducts('especial', event)">Especiales</button>
+        </div>
+
+        <div id="productsGrid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+    </div>
+</section>
+
+<!-- Combos -->
+<section id="combos" class="py-24 sm:py-28 bg-walnut-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto reveal">
+            <p class="text-gold-600 uppercase tracking-[0.25em] text-xs font-semibold">Ediciones limitadas</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-walnut-700 mt-3">Combos especiales</h2>
+            <p class="mt-4 text-walnut-500">Sets curados con descuentos exclusivos. Más cuidado, mejor precio.</p>
+        </div>
+        <div id="combosGrid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section id="testimonios" class="py-24 sm:py-28 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto reveal">
+            <p class="text-gold-600 uppercase tracking-[0.25em] text-xs font-semibold">Testimonios</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-walnut-700 mt-3">Lo que dicen nuestros clientes</h2>
+            <p class="mt-4 text-walnut-500">Miles de pieles, una sola opinión: KAIRÓS funciona.</p>
+        </div>
+        <div id="testimonialsGrid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-24 sm:py-28 bg-gradient-to-b from-ivory to-cream">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto reveal">
+            <p class="text-gold-600 uppercase tracking-[0.25em] text-xs font-semibold">Preguntas frecuentes</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-walnut-700 mt-3">Resolvemos tus dudas</h2>
+            <p class="mt-4 text-walnut-500">Lo que más nos preguntan antes de la primera compra.</p>
+        </div>
+
+        <div class="mt-12 space-y-3">
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿En cuánto tiempo veo resultados?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">La mayoría de nuestras clientes notan piel más hidratada y suave desde la <strong>primera semana</strong>. Resultados visibles en arrugas finas y textura aparecen entre las <strong>2 y 4 semanas</strong> de uso constante (mañana y noche). La regeneración celular completa toma aproximadamente <strong>6-8 semanas</strong>.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Es seguro para piel sensible?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Sí, completamente. Nuestras fórmulas son <strong>100% naturales, sin parabenos, sin sulfatos ni fragancias sintéticas</strong>. El sebo de res tiene un perfil lipídico muy similar al de la piel humana, por lo que es bien tolerado incluso por pieles reactivas, atópicas o con eccema. Si tienes una condición específica (rosácea severa, dermatitis), te recomendamos consultar a tu dermatólogo antes de usar.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Cómo realizo el pago?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Aceptamos múltiples formas de pago: <strong>pago contra entrega</strong> (pagas al recibir, disponible en la mayoría de ciudades), transferencia bancaria, Nequi, Daviplata, MercadoPago y tarjeta de crédito/débito. Te confirmaremos las opciones disponibles para tu zona cuando nos escribas por WhatsApp.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Cuánto demora el envío?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Enviamos a toda Colombia con los mejores transportistas. Tiempos estimados: <strong>1-2 días hábiles</strong> en Bogotá, Medellín, Cali y otras ciudades grandes; <strong>2-4 días hábiles</strong> en ciudades intermedias; <strong>3-6 días hábiles</strong> en zonas rurales o apartadas. Te enviamos número de guía de rastreo el mismo día que despachamos tu pedido.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Tienen garantía de devolución?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Sí. Si el producto te llega defectuoso, con daño, o simplemente no es lo que esperabas, tienes <strong>30 días</strong> desde la entrega para escribirnos sin obligación alguna. Te enviamos un reemplazo gratis o te devolvemos tu dinero. Sin letra pequeña, sin complicaciones.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Cuánto dura una crema?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Con uso diario (2 veces al día — mañana y noche), una unidad rinde aproximadamente <strong>2 a 3 meses</strong> dependiendo de la cantidad que uses por aplicación. La fecha de vencimiento es de <strong>18 meses desde su elaboración</strong> cuando el producto está sellado. Abierto, recomendamos usarlo dentro de 6 meses.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Tiene algún olor particular?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Nuestras cremas tienen un aroma suave y natural heredado de los ingredientes. No usamos fragancias sintéticas ni perfumes artificiales. Algunos clientes lo describen como un aroma cálido a tierra y plantas. Si eres sensible a los olores, te recomendamos hacer una prueba pequeña primero.</p>
+                </div>
+            </details>
+
+            <details class="faq-item bg-white rounded-2xl border border-sand/60 shadow-soft overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer hover:bg-walnut-50">
+                    <h3 class="faq-q font-serif text-lg text-walnut-600">¿Puedo usarla durante el día?</h3>
+                    <svg class="chev w-5 h-5 text-walnut-400 shrink-0" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </summary>
+                <div class="faq-body px-5 sm:px-6">
+                    <p class="pb-5 sm:pb-6 text-walnut-500 leading-relaxed">Sí, totalmente. La mayoría de nuestras fórmulas son multifunción (día y noche). Si tienes piel muy grasa, usarla en la mañana con una aplicación muy ligera es ideal. La Crema Noche Premium está especialmente formulada para la regeneración nocturna, pero también se puede usar de día. El Sérum Facial Nutritivo es perfecto para la mañana bajo maquillaje.</p>
+                </div>
+            </details>
+
+        <!-- Schema.org FAQ -->
+        <script type="application/ld+json">
+        {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+            {"@type":"Question","name":"¿En cuánto tiempo veo resultados?","acceptedAnswer":{"@type":"Answer","text":"La mayoría de nuestras clientes notan piel más hidratada y suave desde la primera semana. Resultados visibles en arrugas finas entre 2 y 4 semanas de uso constante. La regeneración celular completa toma 6-8 semanas."}},
+            {"@type":"Question","name":"¿Es seguro para piel sensible?","acceptedAnswer":{"@type":"Answer","text":"Sí, completamente. Fórmulas 100% naturales, sin parabenos ni fragancias sintéticas. El sebo de res tiene un perfil lipídico similar al humano. Para condiciones severas, consulta a tu dermatólogo."}},
+            {"@type":"Question","name":"¿Cómo realizo el pago?","acceptedAnswer":{"@type":"Answer","text":"Aceptamos pago contra entrega, transferencia bancaria, Nequi, Daviplata, MercadoPago y tarjeta de crédito/débito. Te confirmaremos opciones disponibles para tu zona."}},
+            {"@type":"Question","name":"¿Cuánto demora el envío?","acceptedAnswer":{"@type":"Answer","text":"1-2 días en ciudades grandes, 2-4 días en intermedias, 3-6 días en zonas rurales. Te enviamos número de guía de rastreo el mismo día."}},
+            {"@type":"Question","name":"¿Tienen garantía de devolución?","acceptedAnswer":{"@type":"Answer","text":"Sí, 30 días de garantía. Si llega defectuoso o no es lo esperado, te enviamos uno nuevo o devolvemos tu dinero. Sin complicaciones."}},
+            {"@type":"Question","name":"¿Cuánto dura una crema?","acceptedAnswer":{"@type":"Answer","text":"Con uso diario (2 veces al día), rinde 2-3 meses. La fecha de vencimiento es 18 meses desde elaboración cuando está sellada."}},
+            {"@type":"Question","name":"¿Tiene algún olor particular?","acceptedAnswer":{"@type":"Answer","text":"Aroma suave y natural, sin fragancias sintéticas. Algunos describen un aroma cálido a tierra y plantas."}},
+            {"@type":"Question","name":"¿Puedo usarla durante el día?","acceptedAnswer":{"@type":"Answer","text":"Sí, totalmente. La mayoría de fórmulas son multifunción. Para piel muy grasa, usa cantidad ligera en la mañana."}}
+        ]}
+        </script>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section id="contacto" class="relative py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-walnut-700 via-walnut-600 to-walnut-500"></div>
+    <div class="absolute inset-0 opacity-20 [background:radial-gradient(60%_60%_at_70%_30%,rgba(212,175,55,.5),transparent_60%)]"></div>
+    <div class="relative max-w-3xl mx-auto px-4 sm:px-6 text-center text-ivory">
+        <h2 class="font-serif text-3xl sm:text-4xl">Suscríbete y recibe un 10% adicional</h2>
+        <p class="mt-3 text-ivory/85">Lanzamientos, consejos exclusivos de cuidado y promociones antes que nadie.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">
+            <input id="emailInput" type="email" placeholder="tu@correo.com" class="flex-1 px-5 py-3.5 rounded-full text-ink placeholder-walnut-300 focus:outline-none focus:ring-2 focus:ring-gold-500/60">
+            <button onclick="subscribeNewsletter()" class="bg-gold-500 hover:bg-gold-600 text-walnut-700 font-semibold px-6 py-3.5 rounded-full shadow-gold transition">Suscribirme</button>
+        </div>
+        <p class="mt-4 text-xs text-ivory/60">Sin spam. Cancela cuando quieras.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-walnut-700 text-ivory/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 grid md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+            <div class="flex items-center gap-2">
+                <span class="w-9 h-9 rounded-full bg-gold-500 grid place-items-center text-walnut-700 font-serif font-bold">K</span>
+                <span class="font-serif text-2xl tracking-wide text-ivory">KAIRÓS</span>
+            </div>
+            <p class="mt-4 text-sm text-ivory/70 max-w-md">Cremas premium hechas a mano con sebo de res puro. Cuidado natural, resultados visibles, belleza atemporal.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="https://instagram.com/kairoscremas" target="_blank" rel="noopener" aria-label="Instagram"
+                   class="group w-11 h-11 rounded-full grid place-items-center bg-ivory/5 hover:bg-gradient-to-tr hover:from-[#feda75] hover:via-[#fa7e1e] hover:via-50% hover:to-[#d62976] ring-1 ring-ivory/10 hover:ring-transparent transition-all duration-300 hover:shadow-lift hover:-translate-y-0.5 text-ivory/80 hover:text-white">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-instagram"/></svg>
+                </a>
+                <a href="https://facebook.com/kairoscremas" target="_blank" rel="noopener" aria-label="Facebook"
+                   class="group w-11 h-11 rounded-full grid place-items-center bg-ivory/5 hover:bg-[#1877F2] ring-1 ring-ivory/10 hover:ring-transparent transition-all duration-300 hover:shadow-lift hover:-translate-y-0.5 text-ivory/80 hover:text-white">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-facebook"/></svg>
+                </a>
+                <a href="https://tiktok.com/@kairoscremas" target="_blank" rel="noopener" aria-label="TikTok"
+                   class="group w-11 h-11 rounded-full grid place-items-center bg-ivory/5 hover:bg-black ring-1 ring-ivory/10 hover:ring-transparent transition-all duration-300 hover:shadow-lift hover:-translate-y-0.5 text-ivory/80 hover:text-white">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-tiktok"/></svg>
+                </a>
+                <a href="https://wa.me/573204276960" target="_blank" rel="noopener" aria-label="WhatsApp"
+                   class="group w-11 h-11 rounded-full grid place-items-center bg-ivory/5 hover:bg-[#25D366] ring-1 ring-ivory/10 hover:ring-transparent transition-all duration-300 hover:shadow-lift hover:-translate-y-0.5 text-ivory/80 hover:text-white">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                </a>
+            </div>
+        </div>
+        <div>
+            <h4 class="font-serif text-lg text-ivory">Enlaces</h4>
+            <ul class="mt-4 space-y-2 text-sm">
+                <li><a class="hover:text-gold-400 cursor-pointer transition" onclick="scrollToSection('productos')">Productos</a></li>
+                <li><a class="hover:text-gold-400 cursor-pointer transition" onclick="scrollToSection('combos')">Combos</a></li>
+                <li><a class="hover:text-gold-400 cursor-pointer transition" onclick="scrollToSection('beneficios')">Beneficios</a></li>
+                <li><a class="hover:text-gold-400 cursor-pointer transition" onclick="scrollToSection('testimonios')">Testimonios</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-serif text-lg text-ivory">Contacto</h4>
+            <ul class="mt-4 space-y-2.5 text-sm">
+                <li class="flex items-center gap-2.5"><svg class="w-4 h-4 text-gold-400 shrink-0" aria-hidden="true"><use href="#i-pin"/></svg> Colombia</li>
+                <li class="flex items-center gap-2.5"><svg class="w-4 h-4 text-gold-400 shrink-0" aria-hidden="true"><use href="#i-mail"/></svg> <a href="mailto:contacto@cremaspremium.com" class="hover:text-gold-400 transition">contacto@cremaspremium.com</a></li>
+                <li class="flex items-center gap-2.5"><svg class="w-4 h-4 text-gold-400 shrink-0" aria-hidden="true"><use href="#i-whatsapp"/></svg> <a href="https://wa.me/573204276960" target="_blank" rel="noopener" class="hover:text-gold-400 transition">+57 320 4276960</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-ivory/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 text-xs text-ivory/60 flex flex-wrap justify-between gap-3">
+            <p>© <span id="year"></span> KAIRÓS. Todos los derechos reservados.</p>
+            <p>Hecho con cariño en Colombia.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- JSON-LD: marca y sitio -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "name": "KAIRÓS",
+            "slogan": "Belleza atemporal, nutrida por la naturaleza.",
+            "description": "Cremas premium 100% naturales con sebo de res. Nutrición profunda y cuidado de la piel.",
+            "email": "contacto@cremaspremium.com",
+            "telephone": "+57 320 4276960",
+            "areaServed": "CO",
+            "sameAs": [
+                "https://instagram.com/kairoscremas",
+                "https://facebook.com/kairoscremas",
+                "https://tiktok.com/@kairoscremas"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "name": "KAIRÓS",
+            "inLanguage": "es-CO"
+        }
+    ]
+}
+</script>
+
+<!-- Cart Drawer -->
+<div id="cartBackdrop" onclick="closeCart()"></div>
+<div id="cartDrawer" class="overflow-y-auto">
+    <div class="flex items-center justify-between p-6 border-b border-sand/60 sticky top-0 bg-ivory">
+        <h2 class="font-serif text-2xl text-walnut-700">Tu carrito</h2>
+        <button onclick="closeCart()" class="p-2 hover:bg-walnut-50 rounded-lg transition">
+            <svg class="w-6 h-6" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+    </div>
+    <div id="cartItems" class="flex-1 p-6 space-y-4"></div>
+    <div class="border-t border-sand/60 p-6 bg-ivory">
+        <div id="cartEmpty" class="text-center py-8 text-walnut-400">
+            <svg class="w-12 h-12 mx-auto mb-3 opacity-50" aria-hidden="true"><use href="#i-cart"/></svg>
+            <p class="text-sm">Tu carrito está vacío</p>
+        </div>
+        <div id="cartSummary" class="hidden">
+            <div class="flex justify-between mb-4 pb-4 border-b border-sand/60">
+                <span class="text-walnut-600">Total:</span>
+                <span id="cartTotal" class="font-serif text-2xl text-walnut-700">$0</span>
+            </div>
+            <button onclick="sendCartToWhatsApp()" class="w-full bg-[#25D366] hover:bg-[#1ebe57] text-white font-semibold py-3 rounded-xl transition">
+                <svg class="w-4 h-4 inline mr-2" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                Enviar pedido por WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Quick View Modal -->
+<div id="quickViewBackdrop" onclick="closeQuickView()"></div>
+<div id="quickViewModal" onclick="event.target === this && closeQuickView()">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-lift">
+        <div class="flex items-center justify-between p-6 border-b border-sand/60 sticky top-0 bg-ivory">
+            <h2 class="font-serif text-2xl text-walnut-700">Detalles del producto</h2>
+            <button onclick="closeQuickView()" class="p-2 hover:bg-walnut-50 rounded-lg transition">
+                <svg class="w-6 h-6" aria-hidden="true"><use href="#i-x"/></svg>
+            </button>
+        </div>
+        <div id="quickViewContent" class="p-8">
+            <!-- Se llena dinámicamente -->
+        </div>
+    </div>
+</div>
+
+<!-- Social proof toast -->
+<div id="socialProof" role="status" aria-live="polite">
+    <div class="bg-white border border-sand/80 shadow-lift rounded-2xl p-4 flex items-center gap-3">
+        <div id="spAvatar" class="w-11 h-11 rounded-full bg-gradient-to-br from-walnut-400 to-walnut-600 text-ivory font-serif text-lg grid place-items-center shrink-0">V</div>
+        <div class="min-w-0 flex-1">
+            <p class="text-sm text-walnut-700 truncate"><strong id="spName">Valentina</strong> acabó de comprar</p>
+            <p id="spProduct" class="text-xs text-walnut-500 truncate">Crema Facial Regeneradora</p>
+            <p id="spTime" class="text-[10px] text-walnut-400 mt-0.5 uppercase tracking-wider">hace 3 minutos</p>
+        </div>
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" aria-hidden="true"></span>
+    </div>
+</div>
+
+<!-- WhatsApp floating CTA -->
+<a href="https://wa.me/573204276960" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"
+   class="group fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe57] text-white font-semibold pl-3 pr-5 py-3 rounded-full shadow-lift hover:shadow-[0_18px_40px_-12px_rgba(37,211,102,.55)] transition-all animate-floaty">
+    <span class="relative w-8 h-8 grid place-items-center rounded-full bg-white/15">
+        <span class="absolute inset-0 rounded-full bg-white/30 animate-ping"></span>
+        <svg class="relative w-5 h-5" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    </span>
+    <span class="hidden sm:inline text-sm">Chatea con nosotros</span>
+</a>
+
+<script>
+    // ===== Datos por defecto =====
+    const defaultProducts = [
+        { id: 1, name: 'Crema Facial Regeneradora', category: 'facial',   price: '$45.000', description: 'Crema facial con sebo de res y vitamina E para regeneración celular',   image: 'imagenes/crema-facial-regeneradora.jpg' },
+        { id: 2, name: 'Crema Corporal Nutritiva',  category: 'corporal', price: '$55.000', description: 'Hidratación profunda para todo el cuerpo con sebo de res puro',         image: 'imagenes/crema-corporal-nutritiva.jpg' },
+        { id: 3, name: 'Crema Anti-Edad Facial',    category: 'facial',   price: '$65.000', description: 'Reduce arrugas y líneas de expresión con sebo de res y colágeno',       image: 'imagenes/crema-anti-edad.jpg' },
+        { id: 4, name: 'Crema Manos Restauradora',  category: 'especial', price: '$35.000', description: 'Cuidado especializado para manos con propiedades rejuvenecedoras',     image: 'imagenes/crema-manos.jpg' },
+        { id: 5, name: 'Crema Noche Premium',       category: 'facial',   price: '$70.000', description: 'Regeneración nocturna con sebo de res y aceites naturales',             image: 'imagenes/crema-noche.jpg' },
+        { id: 6, name: 'Crema Pies y Talones',      category: 'especial', price: '$40.000', description: 'Reparación intensiva para pies secos y agrietados',                     image: 'imagenes/crema-pies.jpg' },
+        { id: 7, name: 'Crema Hidratante Corporal', category: 'corporal', price: '$50.000', description: 'Hidratación 24h con sebo de res y extractos de plantas',                image: 'imagenes/crema-hidratante.jpg' },
+        { id: 8, name: 'Crema Cuello y Escote',     category: 'especial', price: '$48.000', description: 'Tratamiento especial para zonas delicadas con firmeza',                 image: 'imagenes/crema-cuello.jpg' }
+    ];
+
+    let products  = JSON.parse(localStorage.getItem('kairos_products'))  || defaultProducts;
+    let combos    = JSON.parse(localStorage.getItem('kairos_combos'))    || [];
+    let promotion = JSON.parse(localStorage.getItem('kairos_promotion')) || { code: 'KAIROS2024', percent: 20, desc: 'Descuento en primer compra' };
+
+    const testimonials = [
+        { text: '¡Increíble! Mi piel cambió completamente en dos semanas. Se siente suave y rejuvenecida.', author: 'María González', stars: 5 },
+        { text: 'La mejor crema que he probado. Totalmente natural y el sebo de res es lo mejor para la hidratación.', author: 'Ana Martínez', stars: 5 },
+        { text: 'Mi dermatólogo la recomendó y no me arrepiento. Excelente relación calidad-precio.', author: 'Carlos López', stars: 5 },
+        { text: 'Llevo 3 meses usándola y mis amigas me preguntan qué hago diferente. ¡Recomendado 100%!', author: 'Diana Rodríguez', stars: 5 },
+        { text: 'Sin químicos, sin parabenos. Es justo lo que necesitaba para mi piel sensible.', author: 'Roberto Sánchez', stars: 5 },
+        { text: 'La calidad es superior. Verdaderamente premium y vale cada peso invertido.', author: 'Sofía Castro', stars: 5 }
+    ];
+
+    const WHATSAPP_NUMBER = '573204276960';
+
+    // ===== Helpers =====
+    const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const escAttr = (s) => esc(s).replace(/`/g, '&#96;');
+    const initials = (name) => String(name).split(' ').filter(Boolean).slice(0,2).map(w => w[0].toUpperCase()).join('');
+
+    // Estrellas SVG (5 huecos, las primeras N llenas)
+    function starsSvg(filled = 5, total = 5) {
+        let out = '';
+        for (let i = 0; i < total; i++) {
+            out += `<svg class="w-3.5 h-3.5 ${i < filled ? 'text-gold-500' : 'text-walnut-200'}" aria-hidden="true"><use href="#i-star"/></svg>`;
+        }
+        return out;
+    }
+
+    // ===== Generar Schema.org Product JSON-LD =====
+    function generateProductSchema(product) {
+        const priceNum = parseInt(String(product.price).replace(/\D/g, ''), 10) || 0;
+        const priceCOP = (priceNum / 100).toFixed(2); // Convert to peso amount
+        const schema = {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": product.name,
+            "description": product.description,
+            "image": resolveImage(product.image) || placeholderSvg(product.name, product.category),
+            "brand": {
+                "@type": "Brand",
+                "name": "KAIRÓS"
+            },
+            "manufacturer": {
+                "@type": "Organization",
+                "name": "KAIRÓS",
+                "url": "https://cremaspremium.com"
+            },
+            "category": product.category || "beauty",
+            "offers": {
+                "@type": "Offer",
+                "url": "https://cremaspremium.com",
+                "priceCurrency": "COP",
+                "price": priceCOP,
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                    "@type": "Organization",
+                    "name": "KAIRÓS"
+                }
+            },
+            "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "ratingCount": "48",
+                "bestRating": "5",
+                "worstRating": "1"
+            },
+            "review": [
+                {
+                    "@type": "Review",
+                    "reviewRating": {"@type": "Rating", "ratingValue": "5"},
+                    "author": {"@type": "Person", "name": "María González"},
+                    "reviewBody": "¡Increíble! Mi piel cambió completamente en dos semanas. Se siente suave y rejuvenecida."
+                },
+                {
+                    "@type": "Review",
+                    "reviewRating": {"@type": "Rating", "ratingValue": "5"},
+                    "author": {"@type": "Person", "name": "Ana Martínez"},
+                    "reviewBody": "La mejor crema que he probado. Totalmente natural y el sebo de res es lo mejor para la hidratación."
+                }
+            ]
+        };
+        
+        // Inyectar en head
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.textContent = JSON.stringify(schema);
+        if (!document.querySelector(`script[data-product-id="${product.id}"]`)) {
+            script.setAttribute('data-product-id', product.id);
+            document.head.appendChild(script);
+        }
+    }
+
+    // Generar schemas para todos los productos iniciales
+    function generateAllProductSchemas() {
+        products.forEach(product => generateProductSchema(product));
+    }
+
+    // Placeholder SVG elegante (data URI) para cuando no hay imagen real
+    function placeholderSvg(name, category) {
+        const palettes = {
+            facial:   ['#A98A5E', '#3D2E1F'],
+            corporal: ['#7B5E3B', '#2C2014'],
+            especial: ['#5C4530', '#1F1B17']
+        };
+        const [c1, c2] = palettes[category] || palettes.facial;
+        const label = (category || '').toString().toUpperCase();
+        const ini = initials(name) || 'K';
+        const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>
+            <defs>
+                <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+                    <stop offset='0' stop-color='${c1}'/>
+                    <stop offset='1' stop-color='${c2}'/>
+                </linearGradient>
+                <radialGradient id='glow' cx='30%' cy='30%' r='60%'>
+                    <stop offset='0' stop-color='#D4AF37' stop-opacity='0.35'/>
+                    <stop offset='1' stop-color='#D4AF37' stop-opacity='0'/>
+                </radialGradient>
+            </defs>
+            <rect width='600' height='600' fill='url(#g)'/>
+            <rect width='600' height='600' fill='url(#glow)'/>
+            <circle cx='300' cy='250' r='130' fill='none' stroke='#D4AF37' stroke-opacity='0.25' stroke-width='2'/>
+            <circle cx='300' cy='250' r='95' fill='#D4AF37' fill-opacity='0.08'/>
+            <text x='300' y='290' text-anchor='middle' font-family='Georgia, serif' font-size='150' font-weight='700' fill='#D4AF37'>${ini}</text>
+            <text x='300' y='400' text-anchor='middle' font-family='Inter, sans-serif' font-size='30' letter-spacing='10' fill='#FAF7F2' opacity='0.95'>KAIRÓS</text>
+            ${label ? `<text x='300' y='450' text-anchor='middle' font-family='Inter, sans-serif' font-size='18' letter-spacing='6' fill='#FAF7F2' opacity='0.55'>${label}</text>` : ''}
+            <line x1='220' y1='480' x2='380' y2='480' stroke='#D4AF37' stroke-opacity='0.5' stroke-width='1'/>
+            <text x='300' y='510' text-anchor='middle' font-family='Inter, sans-serif' font-size='13' letter-spacing='3' fill='#FAF7F2' opacity='0.5'>NATURAL · PREMIUM</text>
+        </svg>`;
+        return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    }
+
+    // ¿La ruta de imagen apunta a un archivo realmente cargado? Si no, usamos placeholder.
+    function resolveImage(p) {
+        if (!p) return null;
+        // data URIs (subidas por admin) o URLs absolutas las usamos tal cual
+        if (/^(data:|https?:)/i.test(p)) return p;
+        // rutas relativas a imagenes/ las dejamos pasar; el onerror se encarga del fallback
+        return p;
+    }
+
+    // ===== Render productos =====
+    function renderProducts(filter = 'todos') {
+        const grid = document.getElementById('productsGrid');
+        grid.innerHTML = '';
+
+        const filtered = filter === 'todos' ? products : products.filter(p => p.category === filter);
+
+        if (filtered.length === 0) {
+            grid.innerHTML = `<div class="col-span-full text-center text-walnut-400 py-12">No hay productos en esta categoría aún.</div>`;
+            return;
+        }
+
+        filtered.forEach((product, i) => {
+            const card = document.createElement('article');
+            card.className = 'group bg-white rounded-2xl overflow-hidden border border-sand/60 shadow-soft hover:shadow-lift transition animate-fade-up';
+            card.style.animationDelay = (i * 0.05) + 's';
+            const cat = (product.category || '').toString();
+            const catLabel = cat ? cat.charAt(0).toUpperCase() + cat.slice(1) : '';
+            const ph = placeholderSvg(product.name, cat);
+            const src = resolveImage(product.image) || ph;
+
+            card.innerHTML = `
+                <div class="relative aspect-square overflow-hidden bg-walnut-50 cursor-pointer group/img" onclick="openQuickView(${JSON.stringify(product).replace(/"/g, '&quot;')})">
+                    <img src="${escAttr(src)}" alt="${escAttr(product.name)}"
+                         loading="lazy" decoding="async"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                         onerror="this.onerror=null; this.src='${escAttr(ph)}';">
+                    <div class="absolute inset-0 bg-black/0 group-hover/img:bg-black/20 transition flex items-center justify-center opacity-0 group-hover/img:opacity-100 transition">
+                        <svg class="w-8 h-8 text-white" aria-hidden="true"><use href="#i-eye"/></svg>
+                    </div>
+                    ${catLabel ? `<span class="absolute top-3 left-3 bg-ivory/90 backdrop-blur-sm text-walnut-600 text-xs font-semibold px-3 py-1 rounded-full shadow-soft">${esc(catLabel)}</span>` : ''}
+                    <span class="absolute top-3 right-3 bg-gold-500 text-walnut-700 text-xs font-bold px-3 py-1 rounded-full shadow-gold">PREMIUM</span>
+                </div>
+                <div class="p-5">
+                    <div class="flex items-center gap-1 text-gold-500 text-sm mb-2">${starsSvg(5)}<span class="text-walnut-400 ml-1.5 text-xs">(4.9)</span></div>
+                    <h3 class="font-serif text-lg text-walnut-700 leading-snug">${esc(product.name)}</h3>
+                    <p class="mt-1 text-sm text-walnut-500 line-clamp-2 min-h-[2.5rem]">${esc(product.description)}</p>
+                    <div class="mt-4 flex items-end justify-between">
+                        <p class="font-serif text-2xl text-walnut-700">${esc(product.price)}</p>
+                    </div>
+                    <button onclick='addToCart(${JSON.stringify(product.name)}, ${JSON.stringify(product.description)}, ${JSON.stringify(product.price)})'
+                            class="mt-4 w-full bg-walnut-700 hover:bg-walnut-600 text-ivory font-semibold py-3 rounded-xl transition group/btn inline-flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Comprar por WhatsApp
+                        <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                    </button>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+        if (typeof refreshTilt === 'function') refreshTilt();
+    }
+
+    // ===== Filtros =====
+    function filterProducts(category, ev) {
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+        const trigger = (ev && ev.currentTarget) || (window.event && window.event.target);
+        if (trigger && trigger.classList) trigger.classList.add('active');
+        renderProducts(category);
+    }
+
+    // ===== Combos =====
+    function renderCombos() {
+        const grid = document.getElementById('combosGrid');
+        grid.innerHTML = '';
+
+        if (!combos || combos.length === 0) {
+            grid.innerHTML = `<div class="col-span-full text-center text-walnut-400 py-16 italic">Próximamente combos especiales...</div>`;
+            return;
+        }
+
+        combos.forEach((combo, i) => {
+            const card = document.createElement('article');
+            card.className = 'relative bg-white rounded-2xl overflow-hidden border-2 border-gold-500/30 shadow-soft hover:shadow-lift hover:-translate-y-1 transition animate-fade-up';
+            card.style.animationDelay = (i * 0.05) + 's';
+
+            const orig = parseInt(String(combo.originalPrice).replace(/\D/g, ''), 10) || 0;
+            const fin  = parseInt(String(combo.price).replace(/\D/g, ''), 10) || 0;
+            const discount = orig > 0 ? Math.round(((orig - fin) / orig) * 100) : 0;
+
+            card.innerHTML = `
+                <span class="absolute top-4 right-4 z-10 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-soft">🎁 COMBO</span>
+                <div class="bg-gradient-to-br from-gold-400 to-gold-500 p-7 text-walnut-700">
+                    <h3 class="font-serif text-2xl">${esc(combo.name)}</h3>
+                    <div class="mt-4 flex items-center flex-wrap gap-3">
+                        <span class="line-through text-walnut-700/50 text-base">${esc(combo.originalPrice)}</span>
+                        <span class="font-serif text-3xl">${esc(combo.price)}</span>
+                        ${discount > 0 ? `<span class="bg-red-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">-${discount}%</span>` : ''}
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-walnut-500 text-sm leading-relaxed">${esc(combo.description)}</p>
+                    <button onclick='buyCombo(${JSON.stringify(combo.name)}, ${JSON.stringify(combo.price)})'
+                            class="mt-5 w-full bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700 text-white font-semibold py-3 rounded-xl transition">
+                        Comprar combo →
+                    </button>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    }
+
+    function buyCombo(nombre, precio) {
+        const mensaje = `Hola! Me interesa el siguiente combo:\n\n${nombre}\n\nPrecio: ${precio}\n\nMe gustaría conocer más información y realizar la compra.`;
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`, '_blank');
+    }
+
+    // ===== Promoción =====
+    function updatePromotion() {
+        document.getElementById('discountCodeDisplay').textContent = promotion.code;
+        document.getElementById('discountPercentDisplay').textContent = promotion.percent;
+    }
+
+    // ===== Testimonios =====
+    function renderTestimonials() {
+        const grid = document.getElementById('testimonialsGrid');
+        grid.innerHTML = '';
+        const palette = ['from-walnut-400 to-walnut-600', 'from-gold-400 to-gold-600', 'from-walnut-500 to-walnut-700'];
+
+        testimonials.forEach((t, i) => {
+            const card = document.createElement('article');
+            card.className = 'reveal bg-white rounded-2xl p-7 border border-sand/60 shadow-soft hover:shadow-lift transition';
+            card.innerHTML = `
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br ${palette[i % palette.length]} text-ivory font-serif text-lg grid place-items-center">${esc(initials(t.author))}</div>
+                    <div>
+                        <p class="font-semibold text-walnut-700">${esc(t.author)}</p>
+                        <div class="flex items-center gap-0.5 text-gold-500 mt-0.5">${starsSvg(t.stars)}</div>
+                    </div>
+                </div>
+                <p class="mt-5 text-walnut-500 italic leading-relaxed">"${esc(t.text)}"</p>
+            `;
+            grid.appendChild(card);
+        });
+    }
+
+    // ===== Carrito (Cart Drawer) =====
+    let cart = JSON.parse(localStorage.getItem('kairos_cart')) || [];
+
+    function openCart() {
+        document.getElementById('cartBackdrop').classList.add('open');
+        document.getElementById('cartDrawer').classList.add('open');
+        updateCartUI();
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeCart() {
+        document.getElementById('cartBackdrop').classList.remove('open');
+        document.getElementById('cartDrawer').classList.remove('open');
+        document.body.style.overflow = '';
+    }
+
+    function addToCart(nombre, descripcion, precio) {
+        const item = { id: Date.now(), nombre, descripcion, precio, qty: 1 };
+        // Buscar si ya existe en el carrito
+        const existing = cart.find(c => c.nombre === nombre);
+        if (existing) {
+            existing.qty += 1;
+        } else {
+            cart.push(item);
+        }
+        localStorage.setItem('kairos_cart', JSON.stringify(cart));
+        updateCartBadge();
+        
+        // Mostrar notificación
+        const badge = document.getElementById('cartBadge');
+        badge.classList.remove('hidden');
+        badge.textContent = cart.length;
+        
+        // Opcional: abrir carrito automáticamente
+        // openCart();
+    }
+
+    function removeFromCart(itemId) {
+        cart = cart.filter(c => c.id !== itemId);
+        localStorage.setItem('kairos_cart', JSON.stringify(cart));
+        updateCartUI();
+        updateCartBadge();
+    }
+
+    function updateCartQty(itemId, qty) {
+        const item = cart.find(c => c.id === itemId);
+        if (item) {
+            item.qty = Math.max(1, qty);
+            localStorage.setItem('kairos_cart', JSON.stringify(cart));
+            updateCartUI();
+        }
+    }
+
+    function updateCartBadge() {
+        const badge = document.getElementById('cartBadge');
+        const count = cart.length;
+        if (count > 0) {
+            badge.textContent = count;
+            badge.classList.remove('hidden');
+        } else {
+            badge.classList.add('hidden');
+        }
+    }
+
+    function updateCartUI() {
+        const itemsContainer = document.getElementById('cartItems');
+        const summary = document.getElementById('cartSummary');
+        const empty = document.getElementById('cartEmpty');
+        const total = document.getElementById('cartTotal');
+
+        itemsContainer.innerHTML = '';
+        if (cart.length === 0) {
+            empty.classList.remove('hidden');
+            summary.classList.add('hidden');
+            return;
+        }
+
+        empty.classList.add('hidden');
+        summary.classList.remove('hidden');
+
+        let totalPrice = 0;
+        cart.forEach(item => {
+            const priceNum = parseInt(String(item.precio).replace(/\D/g, ''), 10) || 0;
+            totalPrice += priceNum * item.qty;
+            
+            const card = document.createElement('div');
+            card.className = 'bg-walnut-50 rounded-xl p-4 border border-sand/60 flex gap-4 items-start';
+            card.innerHTML = `
+                <div class="flex-1 min-w-0">
+                    <h4 class="font-semibold text-walnut-700 truncate">${esc(item.nombre)}</h4>
+                    <p class="text-xs text-walnut-500 line-clamp-1 mt-1">${esc(item.descripcion)}</p>
+                    <p class="font-serif text-lg text-gold-600 mt-2">${esc(item.precio)}</p>
+                </div>
+                <div class="flex flex-col gap-2 items-end">
+                    <div class="flex items-center gap-1 bg-white rounded-lg border border-sand/60">
+                        <button onclick="updateCartQty(${item.id}, ${item.qty - 1})" class="px-2 py-1 hover:bg-walnut-50">
+                            <svg class="w-4 h-4" aria-hidden="true"><use href="#i-minus"/></svg>
+                        </button>
+                        <span class="px-2 text-sm font-medium">${item.qty}</span>
+                        <button onclick="updateCartQty(${item.id}, ${item.qty + 1})" class="px-2 py-1 hover:bg-walnut-50">
+                            <svg class="w-4 h-4" aria-hidden="true"><use href="#i-plus"/></svg>
+                        </button>
+                    </div>
+                    <button onclick="removeFromCart(${item.id})" class="text-red-500 hover:text-red-700 p-1.5 hover:bg-red-50 rounded transition">
+                        <svg class="w-4 h-4" aria-hidden="true"><use href="#i-trash"/></svg>
+                    </button>
+                </div>
+            `;
+            itemsContainer.appendChild(card);
+        });
+
+        total.textContent = '$' + totalPrice.toLocaleString('es-CO');
+    }
+
+    function sendCartToWhatsApp() {
+        if (cart.length === 0) return;
+        
+        let mensaje = '🛍️ *Hola, me interesa este pedido:*\n\n';
+        let totalPrice = 0;
+        
+        cart.forEach((item, idx) => {
+            const priceNum = parseInt(String(item.precio).replace(/\D/g, ''), 10) || 0;
+            totalPrice += priceNum * item.qty;
+            mensaje += `${idx + 1}. *${item.nombre}*\n   Cantidad: ${item.qty}\n   Precio unitario: ${item.precio}\n\n`;
+        });
+        
+        mensaje += `*Total: $${totalPrice.toLocaleString('es-CO')}*\n\n`;
+        mensaje += '¿Cuál es el proceso de compra y envío?';
+        
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`, '_blank');
+    }
+
+    // ===== Quick View Modal =====
+    function openQuickView(product) {
+        const content = document.getElementById('quickViewContent');
+        const ph = placeholderSvg(product.name, product.category);
+        const src = resolveImage(product.image) || ph;
+        
+        content.innerHTML = `
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <img src="${escAttr(src)}" alt="${escAttr(product.name)}"
+                         loading="lazy" decoding="async"
+                         class="w-full rounded-xl bg-walnut-50"
+                         onerror="this.src='${escAttr(ph)}';">
+                </div>
+                <div>
+                    <span class="inline-block bg-gold-100 text-gold-700 text-xs font-bold px-3 py-1 rounded-full mb-3">PREMIUM</span>
+                    <h1 class="font-serif text-3xl text-walnut-700">${esc(product.name)}</h1>
+                    <div class="flex items-center gap-2 mt-4">
+                        <div class="flex gap-0.5">${starsSvg(5)}</div>
+                        <span class="text-sm text-walnut-500">(48 reseñas)</span>
+                    </div>
+                    
+                    <p class="mt-6 text-walnut-600 leading-relaxed">${esc(product.description)}</p>
+                    
+                    <div class="mt-6 p-4 bg-walnut-50 rounded-xl border border-sand/60">
+                        <p class="text-xs text-walnut-500 uppercase tracking-wider mb-1">Precio</p>
+                        <p class="font-serif text-3xl text-walnut-700">${esc(product.price)}</p>
+                    </div>
+                    
+                    <div class="mt-6 space-y-3">
+                        <button onclick="addToCart('${escAttr(product.name)}', '${escAttr(product.description)}', '${escAttr(product.price)}'); closeQuickView();"
+                                class="w-full bg-walnut-700 hover:bg-walnut-600 text-ivory font-semibold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" aria-hidden="true"><use href="#i-cart"/></svg>
+                            Agregar al carrito
+                        </button>
+                        <button onclick='window.open("https://wa.me/${WHATSAPP_NUMBER}?text=" + encodeURIComponent("Hola! Me interesa este producto: ${escAttr(product.name)} - ${escAttr(product.price)}"), "_blank");'
+                                class="w-full bg-[#25D366] hover:bg-[#1ebe57] text-white font-semibold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                            Contactar directamente
+                        </button>
+                    </div>
+                    
+                    <div class="mt-8 space-y-3 text-sm text-walnut-600">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-gold-600" aria-hidden="true"><use href="#i-shield"/></svg>
+                            <span>Garantía 30 días · Sin riesgo</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-gold-600" aria-hidden="true"><use href="#i-leaf"/></svg>
+                            <span>100% Natural · Sin parabenos</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-gold-600" aria-hidden="true"><use href="#i-pin"/></svg>
+                            <span>Envío a toda Colombia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+        
+        document.getElementById('quickViewBackdrop').classList.add('open');
+        document.getElementById('quickViewModal').classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeQuickView() {
+        document.getElementById('quickViewBackdrop').classList.remove('open');
+        document.getElementById('quickViewModal').classList.remove('open');
+        document.body.style.overflow = '';
+    }
+
+    // ===== Newsletter =====
+    function subscribeNewsletter() {
+        const email = document.getElementById('emailInput').value.trim();
+        if (email && /\S+@\S+\.\S+/.test(email)) {
+            alert(`✅ ¡Gracias por suscribirte!\n\nConfirmación enviada a: ${email}`);
+            document.getElementById('emailInput').value = '';
+        } else {
+            alert('Por favor ingresa un correo electrónico válido.');
+        }
+    }
+
+    // ===== Scroll suave + cerrar menú móvil =====
+    function scrollToSection(sectionId) {
+        const el = document.getElementById(sectionId);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+        const menu = document.getElementById('mobileMenu');
+        if (menu && !menu.classList.contains('hidden')) menu.classList.add('hidden');
+    }
+
+    // ===== Word-reveal del titular =====
+    function setupHeroWords() {
+        document.querySelectorAll('#heroTitle [data-words]').forEach((el) => {
+            const text = el.getAttribute('data-words');
+            el.innerHTML = text.split(' ').map((w, idx) =>
+                `<span class="word" style="animation-delay:${idx * 0.08}s">${w}&nbsp;</span>`
+            ).join('');
+        });
+    }
+
+    // ===== Contador animado =====
+    function animateCounter(el) {
+        if (el.dataset.done) return;
+        el.dataset.done = '1';
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        const prefix = el.dataset.prefix || '';
+        const suffix = el.dataset.suffix || '';
+        const thousands = el.dataset.thousands === 'true';
+        const duration = 1800;
+        const start = performance.now();
+        const fmt = (n) => {
+            let s = decimals ? n.toFixed(decimals) : Math.round(n).toString();
+            if (thousands) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+            return prefix + s + suffix;
+        };
+        function tick(now) {
+            const t = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - t, 3);
+            el.textContent = fmt(target * eased);
+            if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+    }
+
+    // ===== Countdown 24h (persiste en sessionStorage) =====
+    function setupCountdown() {
+        const KEY = 'kairos_promo_end';
+        let end = parseInt(sessionStorage.getItem(KEY), 10);
+        if (!end || end < Date.now()) {
+            end = Date.now() + 24 * 60 * 60 * 1000;
+            sessionStorage.setItem(KEY, end);
+        }
+        const pad = (n) => String(n).padStart(2, '0');
+        const h = document.getElementById('cdH'), m = document.getElementById('cdM'), s = document.getElementById('cdS');
+        function tick() {
+            let diff = Math.max(0, end - Date.now());
+            const hh = Math.floor(diff / 3600000); diff -= hh * 3600000;
+            const mm = Math.floor(diff / 60000);   diff -= mm * 60000;
+            const ss = Math.floor(diff / 1000);
+            if (h) h.textContent = pad(hh);
+            if (m) m.textContent = pad(mm);
+            if (s) s.textContent = pad(ss);
+        }
+        tick();
+        setInterval(tick, 1000);
+    }
+
+    // ===== Marquee infinito (duplicar contenido) =====
+    function setupMarquee() {
+        const track = document.getElementById('marqueeTrack');
+        if (!track) return;
+        track.innerHTML += track.innerHTML;
+    }
+
+    // ===== Tilt 3D en tarjetas =====
+    function applyTilt(card) {
+        if (window.matchMedia('(hover: none)').matches) return;
+        const max = 8;
+        card.classList.add('tilt');
+        card.addEventListener('mousemove', (e) => {
+            const r = card.getBoundingClientRect();
+            const px = (e.clientX - r.left) / r.width  - 0.5;
+            const py = (e.clientY - r.top)  / r.height - 0.5;
+            card.style.transform = `perspective(900px) rotateX(${-py * max}deg) rotateY(${px * max}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+    }
+    function refreshTilt() {
+        document.querySelectorAll('#productsGrid > article').forEach(applyTilt);
+    }
+
+    // ===== Botón magnético =====
+    function setupMagnetic() {
+        if (window.matchMedia('(hover: none)').matches) return;
+        document.querySelectorAll('[data-magnetic]').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const r = btn.getBoundingClientRect();
+                const x = e.clientX - (r.left + r.width / 2);
+                const y = e.clientY - (r.top + r.height / 2);
+                btn.style.transform = `translate(${x * 0.18}px, ${y * 0.25}px)`;
+            });
+            btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+        });
+    }
+
+    // ===== Barra de progreso de scroll =====
+    function setupScrollProgress() {
+        const bar = document.getElementById('scrollProgress');
+        if (!bar) return;
+        const update = () => {
+            const h = document.documentElement;
+            const max = h.scrollHeight - h.clientHeight;
+            const p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+            bar.style.width = p + '%';
+        };
+        update();
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
+    }
+
+    // ===== Prueba social rotativa =====
+    function setupSocialProof() {
+        const names = ['Valentina M.', 'Andrés R.', 'Camila P.', 'Daniela G.', 'Sofía B.', 'Mariana L.', 'Laura T.', 'Catalina O.', 'Juliana E.', 'Isabela H.', 'Diego N.', 'Sebastián V.'];
+        const times = ['hace 2 minutos', 'hace 5 minutos', 'hace 11 minutos', 'hace 18 minutos', 'hace 27 minutos', 'hace 42 minutos', 'hace 1 hora'];
+        const el = document.getElementById('socialProof');
+        if (!el) return;
+        const nameEl = document.getElementById('spName');
+        const productEl = document.getElementById('spProduct');
+        const timeEl = document.getElementById('spTime');
+        const avatar = document.getElementById('spAvatar');
+
+        function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+        function show() {
+            if (!products || products.length === 0) return;
+            const name = pick(names);
+            const product = pick(products);
+            const time = pick(times);
+            nameEl.textContent = name.split(' ')[0];
+            productEl.textContent = product.name;
+            timeEl.textContent = time;
+            avatar.textContent = name.charAt(0);
+            el.classList.add('show');
+            setTimeout(() => el.classList.remove('show'), 5500);
+        }
+
+        // Primer popup tras 8s, luego cada 22-30s
+        setTimeout(function loop() {
+            show();
+            setTimeout(loop, 22000 + Math.random() * 8000);
+        }, 8000);
+    }
+
+    // ===== Init =====
+    document.addEventListener('DOMContentLoaded', function() {
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        setupHeroWords();
+        renderProducts();
+        generateAllProductSchemas(); // Generar schemas de productos
+        renderCombos();
+        renderTestimonials();
+        updatePromotion();
+        updateCartBadge(); // Actualizar badge del carrito
+
+        setupCountdown();
+        setupMarquee();
+        setupMagnetic();
+        setupScrollProgress();
+        setupSocialProof();
+        refreshTilt();
+
+        // Toggle menú móvil
+        const menuBtn = document.getElementById('menuBtn');
+        const menu = document.getElementById('mobileMenu');
+        menuBtn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+        // Reveal on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Counters
+        const counterObs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+        }, { threshold: 0.4 });
+        document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
+
+        // Sync con admin.html (storage events + polling cada 3s)
+        window.addEventListener('storage', (e) => {
+            if (e.key === 'kairos_products')  { products  = JSON.parse(e.newValue) || defaultProducts; renderProducts(); }
+            if (e.key === 'kairos_combos')    { combos    = JSON.parse(e.newValue) || [];               renderCombos();   }
+            if (e.key === 'kairos_promotion') { promotion = JSON.parse(e.newValue);                     updatePromotion(); }
+        });
+
+        setInterval(() => {
+            const newProducts  = JSON.parse(localStorage.getItem('kairos_products'));
+            const newCombos    = JSON.parse(localStorage.getItem('kairos_combos'));
+            const newPromotion = JSON.parse(localStorage.getItem('kairos_promotion'));
+
+            if (newProducts  && JSON.stringify(newProducts)  !== JSON.stringify(products))  { products  = newProducts;  renderProducts(); }
+            if (newCombos    && JSON.stringify(newCombos)    !== JSON.stringify(combos))    { combos    = newCombos;    renderCombos();   }
+            if (newPromotion && JSON.stringify(newPromotion) !== JSON.stringify(promotion)) { promotion = newPromotion; updatePromotion(); }
+        }, 3000);
+    });
+</script>
+</body>
+</html>
